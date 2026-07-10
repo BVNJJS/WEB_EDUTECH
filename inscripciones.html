@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripciones y Contacto | EduTech Creativo</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <!-- ENLACE A TU ARCHIVO CSS EXTERNO -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand fs-3 fw-bold" href="index.html">Edu<span>Tech</span> <small class="fs-6 text-muted fw-normal">Creativo</small></a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-3 text-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#cursos">Nuestros Cursos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sedes.html">Sedes Nacionales</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Inscripciones</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HEADER DE LA PÁGINA -->
+    <header class="inscripciones-header text-center">
+        <div class="header-blob"></div>
+        <div class="container position-relative" style="z-index: 2;">
+            <span class="badge bg-success bg-opacity-10 text-success px-3 py-2 rounded-pill mb-3 fw-bold">Proceso de Admisión</span>
+            <h1 class="display-4 fw-bold mb-3">Da el primer paso hacia tu futuro</h1>
+            <p class="lead text-muted max-width-600 mx-auto">Completa el formulario y uno de nuestros coordinadores académicos se pondrá en contacto contigo para resolver todas tus dudas.</p>
+        </div>
+    </header>
+
+    <!-- SECCIÓN DEL FORMULARIO Y CONTACTO -->
+    <section class="pb-5">
+        <div class="container">
+            <div class="form-card row g-0">
+                
+                <!-- Panel Lateral (Izquierda) -->
+                <div class="col-lg-4 d-none d-lg-block">
+                    <div class="contact-info-panel d-flex flex-column justify-content-between">
+                        <div>
+                            <h3 class="fw-bold mb-4">Información de Contacto</h3>
+                            <p class="mb-5 opacity-75 small">Estamos disponibles de Lunes a Viernes para ayudarte a elegir el mejor camino para tu carrera digital.</p>
+                            
+                            <div class="d-flex align-items-center mb-4">
+                                <div class="contact-icon-box"><i class="bi bi-telephone-fill"></i></div>
+                                <div>
+                                    <h6 class="mb-0 fw-bold">Llámanos</h6>
+                                    <small class="opacity-75">+56 9 1234 5678</small>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex align-items-center mb-4">
+                                <div class="contact-icon-box"><i class="bi bi-envelope-fill"></i></div>
+                                <div>
+                                    <h6 class="mb-0 fw-bold">Escríbenos</h6>
+                                    <small class="opacity-75">admision@edutech.cl</small>
+                                </div>
+                            </div>
+
+                            <div class="d-flex align-items-center">
+                                <div class="contact-icon-box"><i class="bi bi-geo-alt-fill"></i></div>
+                                <div>
+                                    <h6 class="mb-0 fw-bold">Casa Central</h6>
+                                    <small class="opacity-75">Sede Puente Alto, RM</small>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="pt-4">
+                            <h6 class="fw-bold mb-3">Síguenos</h6>
+                            <div class="d-flex gap-3">
+                                <a href="#" class="text-white fs-4"><i class="bi bi-instagram"></i></a>
+                                <a href="#" class="text-white fs-4"><i class="bi bi-linkedin"></i></a>
+                                <a href="#" class="text-white fs-4"><i class="bi bi-behance"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulario Validado (Derecha) -->
+                <div class="col-lg-8 p-5">
+                    <h3 class="fw-bold mb-1">Solicita Información</h3>
+                    <p class="text-muted small mb-4">Los campos marcados con (*) son obligatorios.</p>
+                    
+                    <!-- INICIO DEL FORMULARIO CON VALIDACIÓN (novalidate activa el JS de Bootstrap) -->
+                    <form class="row g-3 needs-validation" novalidate>
+                        
+                        <!-- 1. Nombre -->
+                        <div class="col-md-6">
+                            <label for="inputNombre" class="form-label fw-semibold">Nombre Completo *</label>
+                            <input type="text" class="form-control" id="inputNombre" placeholder="Ej. Juan Pérez" required>
+                            <div class="invalid-feedback">Por favor ingresa tu nombre completo.</div>
+                        </div>
+                        
+                        <!-- 2. Teléfono -->
+                        <div class="col-md-6">
+                            <label for="inputTelefono" class="form-label fw-semibold">Teléfono *</label>
+                            <input type="tel" class="form-control" id="inputTelefono" placeholder="+56 9 XXXXXXXX" pattern="[0-9\+\s]{9,15}" required>
+                            <div class="invalid-feedback">Por favor ingresa un número de teléfono válido.</div>
+                        </div>
+
+                        <!-- 3. Correo Electrónico -->
+                        <div class="col-12">
+                            <label for="inputEmail" class="form-label fw-semibold">Correo Electrónico *</label>
+                            <input type="email" class="form-control" id="inputEmail" placeholder="tu@correo.com" required>
+                            <div class="invalid-feedback">Por favor ingresa un correo electrónico válido (incluye el @).</div>
+                        </div>
+
+                        <!-- 4. Curso de Interés -->
+                        <div class="col-md-6">
+                            <label for="inputCurso" class="form-label fw-semibold">Curso de Interés *</label>
+                            <select id="inputCurso" class="form-select" required>
+                                <option value="" selected disabled>Selecciona un programa...</option>
+                                <option value="uiux">Diseño de Experiencias UI/UX</option>
+                                <option value="ilustracion">Ilustración Digital y Concept Art</option>
+                                <option value="web">Maquetación Web y Frameworks CSS</option>
+                            </select>
+                            <div class="invalid-feedback">Debes seleccionar al menos un curso de interés.</div>
+                        </div>
+
+                        <!-- 5. NUEVO: Sede de Preferencia -->
+                        <div class="col-md-6">
+                            <label for="inputSede" class="form-label fw-semibold">Sede de Preferencia *</label>
+                            <select id="inputSede" class="form-select" required>
+                                <option value="" selected disabled>Elige una sede...</option>
+                                <option value="puente-alto">Sede Puente Alto (Casa Central)</option>
+                                <option value="vina-del-mar">Sede Viña del Mar</option>
+                                <option value="concepcion">Sede Concepción</option>
+                            </select>
+                            <div class="invalid-feedback">Debes seleccionar una sede válida.</div>
+                        </div>
+
+                        <!-- 6. Comentarios -->
+                        <div class="col-12">
+                            <label for="inputComentarios" class="form-label fw-semibold">Comentarios o Dudas</label>
+                            <textarea class="form-control" id="inputComentarios" rows="4" placeholder="¿Tienes alguna consulta específica sobre horarios, mallas o formas de pago? Escríbenos aquí." required></textarea>
+                            <div class="invalid-feedback">Por favor déjanos tu comentario o duda.</div>
+                        </div>
+
+                        <!-- Checkbox Términos -->
+                        <div class="col-12">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="gridCheck" required>
+                                <label class="form-check-label text-muted small" for="gridCheck">
+                                    Acepto las políticas de privacidad y el tratamiento de mis datos. *
+                                </label>
+                                <div class="invalid-feedback">Debes aceptar las políticas de privacidad.</div>
+                            </div>
+                        </div>
+
+                        <!-- Botón Enviar -->
+                        <div class="col-12 mt-4">
+                            <button type="submit" class="btn btn-creative">Enviar Solicitud <i class="bi bi-send ms-2"></i></button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap 5 JavaScript Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Script de Validación de Bootstrap -->
+    <script>
+        (() => {
+            'use strict'
+            const forms = document.querySelectorAll('.needs-validation')
+            Array.from(forms).forEach(form => {
+                form.addEventListener('submit', event => {
+                    if (!form.checkValidity()) {
+                        event.preventDefault()
+                        event.stopPropagation()
+                    }
+                    form.classList.add('was-validated')
+                }, false)
+            })
+        })()
+    </script>
+</body>
+</html>

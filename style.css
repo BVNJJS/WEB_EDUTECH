@@ -1,0 +1,297 @@
+/* =========================================
+   1. VARIABLES GLOBALES Y TIPOGRAFÍA
+   ========================================= */
+:root {
+    --verde-vibrante: #22c55e;
+    --verde-oscuro: #15803d;
+    --verde-menta: #f0fdf4;
+    --blanco-puro: #ffffff;
+    --gris-texto: #1f2937;
+    --gris-suave: #f9fafb;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--gris-texto);
+    background-color: var(--blanco-puro);
+    overflow-x: hidden;
+}
+
+/* =========================================
+   2. BARRA DE NAVEGACIÓN (NAVBAR)
+   ========================================= */
+.navbar {
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.03);
+    transition: all 0.3s ease;
+}
+
+.navbar-brand span {
+    color: var(--verde-vibrante);
+    font-weight: 700;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: var(--gris-texto) !important;
+    position: relative;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--verde-vibrante) !important;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 3px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--verde-vibrante);
+    transition: width 0.3s ease;
+    border-radius: 2px;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* =========================================
+   3. BOTONES COMPARTIDOS
+   ========================================= */
+.btn-creative {
+    background-color: var(--verde-vibrante);
+    color: white;
+    font-weight: 600;
+    padding: 12px 30px;
+    border-radius: 50px;
+    border: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(34, 197, 94, 0.3);
+}
+
+.btn-creative:hover {
+    background-color: var(--verde-oscuro);
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(21, 128, 61, 0.4);
+}
+
+/* =========================================
+   4. ESTILOS PÁGINA: INICIO (INDEX)
+   ========================================= */
+/* Carrusel */
+.carousel-item {
+    height: 550px;
+    background: linear-gradient(135deg, #f0fdf4 0%, #ffffff 100%);
+    position: relative;
+}
+
+.carousel-blob {
+    position: absolute;
+    background: rgba(34, 197, 94, 0.1);
+    border-radius: 42% 58% 70% 30% / 45% 45% 55% 55%;
+    width: 400px;
+    height: 400px;
+    right: 10%;
+    top: 10%;
+    animation: float-blob 6s ease-in-out infinite;
+    z-index: 1;
+}
+
+@keyframes float-blob {
+    0%, 100% { transform: translateY(0) scale(1); border-radius: 42% 58% 70% 30% / 45% 45% 55% 55%; }
+    50% { transform: translateY(-20px) scale(1.05); border-radius: 70% 30% 52% 48% / 60% 40% 60% 40%; }
+}
+
+.carousel-caption-custom {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+}
+
+/* Info Shape */
+.info-shape {
+    background: linear-gradient(45deg, #22c55e, #4ade80);
+    border-radius: 30% 70% 47% 53% / 26% 45% 55% 74%;
+    width: 100%;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+/* Tarjetas Cursos */
+.course-card {
+    background: var(--blanco-puro);
+    border: 1px solid rgba(34, 197, 94, 0.15);
+    border-radius: 24px;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    overflow: hidden;
+}
+
+.course-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(34, 197, 94, 0.08);
+    border-color: var(--verde-vibrante);
+}
+
+.card-badge {
+    background-color: #f0fdf4;
+    color: var(--verde-oscuro);
+    font-weight: 600;
+    font-size: 0.85rem;
+    padding: 6px 16px;
+    border-radius: 50px;
+    display: inline-block;
+}
+
+.price-tag {
+    color: var(--verde-oscuro);
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+/* =========================================
+   5. ESTILOS PÁGINA: SEDES
+   ========================================= */
+.sedes-header {
+    background: linear-gradient(135deg, #f0fdf4 0%, #ffffff 100%);
+    padding: 100px 0 60px 0;
+    position: relative;
+}
+
+.header-blob {
+    position: absolute;
+    background: rgba(34, 197, 94, 0.08);
+    border-radius: 50% 50% 30% 70% / 50% 60% 40% 50%;
+    width: 350px;
+    height: 350px;
+    right: -5%;
+    top: 10%;
+    z-index: 1;
+}
+
+.infra-feature {
+    background: var(--blanco-puro);
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+    border-left: 5px solid var(--verde-vibrante);
+    transition: transform 0.3s ease;
+}
+
+.infra-feature:hover {
+    transform: scale(1.03);
+}
+
+.branch-card {
+    background: var(--blanco-puro);
+    border: 1px solid rgba(34, 197, 94, 0.12);
+    border-radius: 24px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+}
+
+.branch-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(34, 197, 94, 0.06);
+    border-color: var(--verde-vibrante);
+}
+
+.branch-header {
+    background: linear-gradient(45deg, #22c55e, #16a34a);
+    color: white;
+    padding: 25px;
+}
+
+.branch-badge {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.lab-list-item {
+    background-color: var(--gris-suave);
+    border-radius: 10px;
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+}
+
+.lab-list-item i {
+    color: var(--verde-vibrante);
+    margin-right: 10px;
+}
+
+.map-placeholder {
+    background-color: #e5e7eb;
+    height: 150px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6b7280;
+    font-size: 0.9rem;
+    border: 1px dashed #9ca3af;
+    margin-top: 15px;
+}
+
+/* =========================================
+   6. ESTILOS PÁGINA: INSCRIPCIONES
+   ========================================= */
+.inscripciones-header {
+    background: linear-gradient(135deg, #f0fdf4 0%, #ffffff 100%);
+    padding: 80px 0 100px 0;
+    position: relative;
+}
+
+.form-card {
+    background: var(--blanco-puro);
+    border: 1px solid rgba(34, 197, 94, 0.15);
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+    margin-top: -80px;
+    position: relative;
+    z-index: 3;
+    overflow: hidden;
+}
+
+.form-control, .form-select {
+    padding: 12px 15px;
+    border-radius: 12px;
+    border: 1px solid #d1d5db;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--verde-vibrante);
+    box-shadow: 0 0 0 0.25rem rgba(34, 197, 94, 0.25);
+}
+
+.contact-info-panel {
+    background: linear-gradient(135deg, var(--verde-vibrante), var(--verde-oscuro));
+    color: white;
+    padding: 40px;
+    height: 100%;
+}
+
+.contact-icon-box {
+    background: rgba(255, 255, 255, 0.2);
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-right: 15px;
+    font-size: 1.2rem;
+}

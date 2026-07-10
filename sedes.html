@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sedes y Laboratorios Nacionales | EduTech Creativo</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --verde-vibrante: #22c55e;
+            --verde-oscuro: #15803d;
+            --verde-menta: #f0fdf4;
+            --blanco-puro: #ffffff;
+            --gris-texto: #1f2937;
+            --gris-suave: #f9fafb;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--gris-texto);
+            background-color: var(--blanco-puro);
+            overflow-x: hidden;
+        }
+
+        /* Navbar Consistente */
+        .navbar {
+            background-color: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.03);
+        }
+        .navbar-brand span {
+            color: var(--verde-vibrante);
+            font-weight: 700;
+        }
+        .nav-link {
+            font-weight: 500;
+            color: var(--gris-texto) !important;
+            position: relative;
+        }
+        .nav-link:hover, .nav-link.active {
+            color: var(--verde-vibrante) !important;
+        }
+
+        /* Header de la Página con Blobs Orgánicos */
+        .sedes-header {
+            background: linear-gradient(135deg, #f0fdf4 0%, #ffffff 100%);
+            padding: 100px 0 60px 0;
+            position: relative;
+        }
+        .header-blob {
+            position: absolute;
+            background: rgba(34, 197, 94, 0.08);
+            border-radius: 50% 50% 30% 70% / 50% 60% 40% 50%;
+            width: 350px;
+            height: 350px;
+            right: -5%;
+            top: 10%;
+            z-index: 1;
+        }
+
+        /* Infraestructura General Highlight */
+        .infra-feature {
+            background: var(--blanco-puro);
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+            border-left: 5px solid var(--verde-vibrante);
+            transition: transform 0.3s ease;
+        }
+        .infra-feature:hover {
+            transform: scale(1.03);
+        }
+
+        /* Tarjetas de Sedes Profesionales */
+        .branch-card {
+            background: var(--blanco-puro);
+            border: 1px solid rgba(34, 197, 94, 0.12);
+            border-radius: 24px;
+            overflow: hidden;
+            transition: all 0.4s ease;
+        }
+        .branch-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(34, 197, 94, 0.06);
+            border-color: var(--verde-vibrante);
+        }
+        .branch-header {
+            background: linear-gradient(45deg, #22c55e, #16a34a);
+            color: white;
+            padding: 25px;
+        }
+        .branch-badge {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        .lab-list-item {
+            background-color: var(--gris-suave);
+            border-radius: 10px;
+            padding: 10px 15px;
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+        }
+        .lab-list-item i {
+            color: var(--verde-vibrante);
+            margin-right: 10px;
+        }
+
+        /* Simulación de Mapa */
+        .map-placeholder {
+            background-color: #e5e7eb;
+            height: 150px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #6b7280;
+            font-size: 0.9rem;
+            border: 1px dashed #9ca3af;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand fs-3 fw-bold" href="index.html">Edu<span>Tech</span> <small class="fs-6 text-muted fw-normal">Creativo</small></a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-3 text-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#cursos">Nuestros Cursos</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Sedes Nacionales</a></li>
+                    <li class="nav-item"><a class="nav-link" href="inscripciones.html">Inscripciones</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HEADER DE LA PÁGINA (Corregido el tag <header>) -->
+    <header class="sedes-header">
+        <div class="header-blob"></div>
+        <div class="container position-relative" style="z-index: 2;">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <span class="badge bg-success bg-opacity-10 text-success px-3 py-2 rounded-pill mb-3 fw-bold">Infraestructura de Apoyo</span>
+                    <h1 class="display-4 fw-bold mb-3">Nuestras Sedes y Laboratorios</h1>
+                    <p class="lead text-muted">Aunque nuestras clases teóricas son 100% online para tu comodidad, contamos con modernas sucursales físicas y laboratorios equipados a lo largo del país para validar tus proyectos y potenciar tu aprendizaje práctico.</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- PILARES DE INFRAESTRUCTURA -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Estándares de Nuestros Laboratorios</h2>
+                <p class="text-muted">Todos nuestros espacios físicos cumplen con las exigencias del entorno digital real.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="infra-feature h-100">
+                        <i class="bi bi-display text-success display-5 mb-3 d-block"></i>
+                        <h4 class="fw-bold">Hardware de Vanguardia</h4>
+                        <p class="text-muted small mb-0">Estaciones de trabajo iMac de 24" y procesadores Apple Silicon M3, optimizados para renderizado, edición de video y maquetación fluida.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="infra-feature h-100">
+                        <i class="bi bi-pencil-fill text-success display-5 mb-3 d-block"></i>
+                        <h4 class="fw-bold">Mesas de Dibujo Wacom</h4>
+                        <p class="text-muted small mb-0">Disponibilidad de tabletas digitalizadoras Wacom Cintiq Pro en nuestros laboratorios de ilustración para un trazo profesional nativo.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="infra-feature h-100">
+                        <i class="bi bi-cpu text-success display-5 mb-3 d-block"></i>
+                        <h4 class="fw-bold">Servidores Locales de Prueba</h4>
+                        <p class="text-muted small mb-0">Entornos de testing integrados para previsualizar tus páginas web antes de subirlas definitivamente a tus repositorios de GitHub Pages.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DETALLE DE LAS SUCURSALES -->
+    <section class="py-5" id="sedes-listado">
+        <div class="container py-3">
+            <div class="row g-4">
+                
+                <!-- SEDE PUENTE ALTO (Sede del Caso Oficial) -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="branch-card h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="branch-header d-flex justify-content-between align-items-center">
+                                <h3 class="fw-bold h4 mb-0">Sede Puente Alto</h3>
+                                <span class="branch-badge">Casa Central</span>
+                            </div>
+                            <div class="p-4">
+                                <p class="text-muted small mb-3"><i class="bi bi-geo-alt-fill text-success me-2"></i>Av. Concha y Toro #1340, Puente Alto, Región Metropolitana.</p>
+                                <p class="text-muted small mb-4"><i class="bi bi-clock-fill text-success me-2"></i>Lunes a Viernes: 08:30 - 21:30 hrs | Sábados: 09:00 - 14:00 hrs.</p>
+                                
+                                <h5 class="fw-bold fs-6 mb-3">Laboratorios disponibles:</h5>
+                                <div class="lab-list-item"><i class="bi bi-check2-circle"></i>2 Labs iMac enfocados en UI/UX Testing</div>
+                                <div class="lab-list-item"><i class="bi bi-check2-circle"></i>Sala de Co-Work y Prototipado Rápido</div>
+                                <div class="lab-list-item"><i class="bi bi-check2-circle"></i>Auditorio para Defensa de Proyectos Web</div>
+                            </div>
+                        </div>
+                        <div class="p-4 pt-0">
+                            <div class="text-secondary small border-top pt-3">
+                                <strong>Contacto Sede:</strong> puentealto@edutech.cl <br>
+                                <strong>Encargado:</strong> Coord. de Tecnologías Digitales.
+                            </div>
+                            <div class="map-placeholder"><i class="bi bi-map me-2"></i>[Mapa Interactivo Concha y Toro]</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SEDE VIÑA DEL MAR (Corregido el style inline con background:) -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="branch-card h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="branch-header d-flex justify-content-between align-items-center" style="background: linear-gradient(45deg, #16a34a, #15803d);">
+                                <h3 class="fw-bold h4 mb-0">Sede Viña del Mar</h3>
+                                <span class="branch-badge">Regiones</span>
+                            </div>
+                            <div class="p-4">
+                                <p class="text-muted small mb-3"><i class="bi bi-geo-alt-fill text-success me-2"></i>Calle Álvares #840, Viña del Mar, Región de Valparaíso.</p>
+                                <p class="text-muted small mb-4"><i class="bi bi-clock-fill text-success me-2"></i>Lunes a Viernes: 09:00 - 20:00 hrs | Sábados: Cerrado.</p>
+                                
+                                <h5 class="fw-bold fs-6 mb-3">Laboratorios disponibles:</h5>
+                                <div class="lab-list-item"><i class="bi bi-check2-circle"></i>1 Laboratorio Abierto de Ilustración Digital</div>
+                                <div class="lab-list-item"><i class="bi bi-check2-circle"></i>Estudio de Concept Art y Colorimetría</div>
+                                <div class="lab-list-item"><i class="bi bi-check2-circle"></i>Zona de Conectividad de Alta Velocidad</div>
+                            </div>
+                        </div>
+                        <div class="p-4 pt-0">
+                            <div class="text-secondary small border-top pt-3">
+                                <strong>Contacto Sede:</strong> vinadelmar@edutech.cl <br>
+                                <strong>Encargado:</strong> Departamento de Industrias Creativas.
+                            </div>
+                            <div class="map-placeholder"><i class="bi bi-map me-2"></i>[Mapa Interactivo Calle Álvares]</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SEDE CONCEPCIÓN -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="branch-card h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="branch-header d-flex justify-content-between align-items-center">
+                                <h3 class="fw-bold h4 mb-0">Sede Concepción</h3>
+                                <span class="branch-badge">Regiones</span>
+                            </div>
+                            <div class="p-4">
+                                <p class="text-muted small mb-3"><i class="bi bi-geo-alt-fill text-success me-2"></i>Av. O'Higgins #345, Concepción, Región del Biobío.</p>
+                                <p class="text-muted small mb-4"><i class="bi bi-clock-fill text-success me-2"></i>Lunes a Viernes: 08:30 - 21:00 hrs | Sábados: 09:00 - 13:00 hrs.</p>
+                                
+                                <h5 class="fw-bold fs-6 mb-3">Laboratorios disponibles:</h5>
+                                <div class="lab-list-item"><i class="bi bi-check2-circle"></i>1 Lab de Maquetación y Frameworks Web</div>
+                                <div class="lab-list-item"><i class="bi bi-check2-circle"></i>Sala de Grabación Audiovisual y Portafolio</div>
+                                <div class="lab-list-item"><i class="bi bi-check2-circle"></i>Biblioteca Digital y Tutorías de Código</div>
+                            </div>
+                        </div>
+                        <div class="p-4 pt-0">
+                            <div class="text-secondary small border-top pt-3">
+                                <strong>Contacto Sede:</strong> concepcion@edutech.cl <br>
+                                <strong>Encargado:</strong> Área de Programación e Interfaz.
+                            </div>
+                            <div class="map-placeholder"><i class="bi bi-map me-2"></i>[Mapa Interactivo Av. O'Higgins]</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPROMISO INSTITUCIONAL -->
+    <section class="py-5 bg-success bg-opacity-10 text-center">
+        <div class="container py-3">
+            <h3 class="fw-bold mb-3">¿Necesitas usar un laboratorio fuera del horario de clases?</h3>
+            <p class="text-muted max-width-600 mx-auto mb-4">Como estudiante activo del Instituto de Capacitación "EduTech", puedes reservar tu estación de trabajo directamente en la intranet de validación de funcionalidad.</p>
+            <a href="inscripciones.html" class="btn btn-success rounded-pill px-4 py-2 fw-bold" style="background-color: var(--verde-vibrante); border: none;">Agendar Visita Guided</a>
+        </div>
+    </section>
+
+    <!-- Bootstrap 5 JavaScript Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

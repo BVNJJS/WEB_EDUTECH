@@ -1,0 +1,150 @@
+/* VARIABLES GLOBALES (Para controlar de forma centralizada la paleta Verde/Blanco) */
+:root {
+    --verde-vibrante: #22c55e;
+    --verde-oscuro: #15803d;
+    --verde-menta: #f0fdf4;
+    --blanco-puro: #ffffff;
+    --gris-texto: #1f2937;
+    --gris-suave: #f9fafb;
+}
+
+/* ESTILOS GENERALES DEL SITIO */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--gris-texto);
+    background-color: var(--blanco-puro);
+    overflow-x: hidden;
+}
+
+/* ENCABEZADO Y MENÚ DE NAVEGACIÓN (HEADER) */
+.navbar {
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.03);
+    transition: all 0.3s ease;
+}
+.navbar-brand span {
+    color: var(--verde-vibrante);
+    font-weight: 700;
+}
+.nav-link {
+    font-weight: 500;
+    color: var(--gris-texto) !important;
+    position: relative;
+}
+.nav-link:hover, .nav-link.active {
+    color: var(--verde-vibrante) !important;
+}
+/* Efecto de línea inferior animada en el menú */
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 3px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--verde-vibrante);
+    transition: width 0.3s ease;
+    border-radius: 2px;
+}
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* SECCIÓN DEL CARRUSEL (MAIN) */
+.carousel-item {
+    height: 550px;
+    background: linear-gradient(135deg, #f0fdf4 0%, #ffffff 100%);
+    position: relative;
+}
+/* Formas orgánicas con deformación fluida */
+.carousel-blob {
+    position: absolute;
+    background: rgba(34, 197, 94, 0.1);
+    border-radius: 42% 58% 70% 30% / 45% 45% 55% 55%;
+    width: 400px;
+    height: 400px;
+    right: 10%;
+    top: 10%;
+    animation: float-blob 6s ease-in-out infinite;
+    z-index: 1;
+}
+.secondary-blob {
+    background: rgba(74, 222, 128, 0.15); 
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+}
+@keyframes float-blob {
+    0%, 100% { transform: translateY(0) scale(1); border-radius: 42% 58% 70% 30% / 45% 45% 55% 55%; }
+    50% { transform: translateY(-20px) scale(1.05); border-radius: 70% 30% 52% 48% / 60% 40% 60% 40%; }
+}
+.carousel-caption-custom {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+}
+.text-gradient-verde {
+    color: var(--verde-vibrante);
+}
+.btn-creative {
+    background-color: var(--verde-vibrante);
+    color: white;
+    font-weight: 600;
+    padding: 12px 30px;
+    border-radius: 50px;
+    border: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(34, 197, 94, 0.3);
+}
+.btn-creative:hover {
+    background-color: var(--verde-oscuro);
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(21, 128, 61, 0.4);
+}
+
+/* SECCIÓN INFORMATIVA */
+.info-shape {
+    background: linear-gradient(45deg, #22c55e, #4ade80);
+    border-radius: 30% 70% 47% 53% / 26% 45% 55% 74%;
+    width: 100%;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+/* CARDS DE LOS CURSOS (MAIN) */
+.course-card {
+    background: var(--blanco-puro);
+    border: 1px solid rgba(34, 197, 94, 0.15);
+    border-radius: 24px;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    overflow: hidden;
+}
+.course-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(34, 197, 94, 0.08);
+    border-color: var(--verde-vibrante);
+}
+.card-badge {
+    background-color: var(--verde-menta);
+    color: var(--verde-oscuro);
+    font-weight: 600;
+    font-size: 0.85rem;
+    padding: 6px 16px;
+    border-radius: 50px;
+    display: inline-block;
+}
+.price-tag {
+    color: var(--verde-oscuro);
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+/* PIE DE PÁGINA (FOOTER) */
+.hover-verde:hover {
+    color: var(--verde-vibrante) !important;
+    transition: color 0.2s ease;
+}
